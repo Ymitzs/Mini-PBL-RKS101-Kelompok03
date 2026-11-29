@@ -11,3 +11,5 @@ PROPOSAL MINI PBL RKS
 - **[29-11-Minggu] - Wahyu:** Mengoordinasikan proyek, Merancang isi Proposal dan lain-lain
 - **[29-11-Minggu] - :Reza** Menulis dan merancang kode program
 - **[Tanggal Hari Ini] - :(nama)** (proses yang sudah dikerjakan)
+- **[Tanggal Hari Ini] - :(nama)** (proses yang sudah dikerjakan)
+- 
